@@ -8,7 +8,7 @@
  {;; sops's decrypted output, read in memory; a secret written as JSON says its name
   metosin/jsonista {:mvn/version "1.0.2"}
   ;; the settings' shape, and settings/secret in it
-  metosin/malli    {:mvn/version "0.20.3"}}
+  metosin/malli    {:mvn/version "0.20.4"}}
 
  :aliases
  {;; the tests:  clojure -X:test
